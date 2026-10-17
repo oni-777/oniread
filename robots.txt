@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://oni-777.github.io/oni.github.io/sitemap.xml
+Sitemap: https://oni-777.github.io/oniread/sitemap.xml
