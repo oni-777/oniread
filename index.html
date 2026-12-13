@@ -723,7 +723,7 @@
              <div class="book-genre-tag">${b.genre}</div>
              <div class="book-cover-title">${b.title}</div>`;
         return `
-        <a class="book-card" href="${href}" ${hasRealLink ? "" : 'title="Chưa gán link cho sách này"'}>
+        <a class="book-card" href="${href}" rel="sponsored nofollow noopener" ${hasRealLink ? "" : 'title="Chưa gán link cho sách này"'}>
           <div class="book-cover" style="${coverStyle}">
             ${coverInner}
             ${b.score > 1 ? `<span class="match-badge">Khớp cao</span>` : ""}
@@ -792,5 +792,6 @@
   </script>
 
   <script src="theme.js"></script>
+<p class="aff-note" style="text-align:center;font-size:12px;opacity:.7;margin:24px auto;max-width:640px;padding:0 16px">Trang có chứa liên kết tiếp thị: nếu bạn mua sách qua các liên kết trên trang, mình có thể nhận một khoản hoa hồng nhỏ. Giá bạn trả không thay đổi.</p>
 </body>
 </html>
