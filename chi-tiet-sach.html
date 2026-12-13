@@ -394,7 +394,7 @@
 
       const hasRealBuyLink = book.buyLink && book.buyLink !== "#";
       const buyBtn = hasRealBuyLink
-        ? `<a class="cta" href="${book.buyLink}" target="_blank" rel="noopener">Mua sách ngay →</a>`
+        ? `<a class="cta" href="${book.buyLink}" target="_blank" rel="noopener sponsored nofollow">Mua sách ngay →</a>`
         : `<a class="cta disabled" href="javascript:void(0)" title="Chưa gán link mua sách">Mua sách ngay →</a>`;
 
       const theme = getTheme(book.genre);
@@ -460,5 +460,6 @@
   </script>
 
   <script src="theme.js"></script>
+<p class="aff-note" style="text-align:center;font-size:12px;opacity:.7;margin:24px auto;max-width:640px;padding:0 16px">Trang có chứa liên kết tiếp thị: nếu bạn mua sách qua các liên kết trên trang, mình có thể nhận một khoản hoa hồng nhỏ. Giá bạn trả không thay đổi.</p>
 </body>
 </html>
